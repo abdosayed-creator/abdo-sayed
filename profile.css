@@ -1,0 +1,92 @@
+body {
+
+  background: #191970;
+
+  color: white;
+
+}
+.info-card,
+
+.action-card {
+
+  background: #000080;
+
+  border-radius: 20px;
+
+  padding: 15px;
+
+  margin-top: 12px;
+
+}
+.avatar-box {
+
+  position: relative;
+
+  width: 120px;
+
+  margin: auto;
+
+}
+
+.avatar-box img {
+
+  width: 100%;
+
+  border-radius: 50%;
+
+}
+
+.avatar-box {
+
+  position: relative;
+
+  width: 120px;
+
+  margin: auto;
+
+}
+
+.avatar-box img {
+
+  width: 100%;
+
+  border-radius: 50%;
+
+}
+
+.upload-icon {
+
+  position: absolute;
+
+  bottom: 5px;
+
+  right: 5px;
+
+  background: rgba(79,107,255,0.9);
+
+  border-radius: 50%;
+
+  padding: 6px;
+
+}
+
+.logout-btn {
+
+  background: #00cfff;
+
+  box-shadow: 0 0 15px rgba(0,207,255,0.7);
+
+}
+.delete-btn {
+
+  background: #ff2b2b;
+
+  box-shadow: 0 0 18px rgba(255,43,43,0.8);
+
+}
+
+.profile {
+  padding-bottom: 130px;
+}
+
+ 

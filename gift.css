@@ -1,0 +1,239 @@
+body{
+
+    background:#191970;
+
+    font-family:Arial;
+
+    display:flex;
+
+    justify-content:center;
+
+    padding-top:30px;
+
+    color:white;
+
+}
+
+.phone{
+
+    width:360px;
+
+}
+
+/* BALANCE BOX */
+
+.balance-box{
+    background: #000080;
+
+    border-radius:20px;
+
+    padding:15px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.5);
+
+}
+
+.title{
+
+    font-size:12px;
+
+    opacity:0.7;
+
+}
+
+h1{
+
+    font-size:28px;
+
+}
+
+button{
+
+    background:#3ccfcf;
+
+    border:none;
+
+    padding:6px 15px;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+}
+
+/* Dollar Image */
+
+.dollar{
+
+    width:100px;
+
+    transform:rotate(-10deg);
+
+    border-radius:10px;
+
+}
+
+/* GRID */
+
+h3{
+
+    margin:15px 0;
+
+}
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:12px;
+
+}
+
+.gift-card{
+
+    background:#000080;
+
+    border-radius:18px;
+
+    padding:12px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    backdrop-filter: blur(0px);
+
+}
+
+.gift-card img{
+
+    width:30px;
+
+}
+
+/* Glow when click */
+
+.gift-card.active{
+
+    box-shadow:0 0 15px #4f6bff,0 0 35px #4f6bff;
+
+    backdrop-filter:blur(4px);
+
+    transform:scale(1.05);
+
+}
+/* ===== FORCE FIX BOTTOM NAV ===== */
+
+.bottom-nav {
+
+  position: fixed !important;
+
+  bottom: 20px !important;
+
+  left: 50% !important;
+
+  transform: translateX(-50%) !important;
+
+  width: 85% !important;
+
+  max-width: 360px !important;
+
+  height: 64px !important;
+
+  display: flex !important;
+
+  flex-direction: row !important;
+
+  justify-content: space-around !important;
+
+  align-items: center !important;
+
+  background: linear-gradient(180deg, #0b2ea8, #061a6b) !important;
+
+  border-radius: 22px !important;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.35) !important;
+
+  z-index: 9999 !important;
+
+  overflow: visible !important;
+
+}
+
+/* nav items */
+
+.nav-item {
+
+  position: relative !important;
+
+  display: flex !important;
+
+  justify-content: center !important;
+
+  align-items: center !important;
+
+  width: 60px !important;
+
+  height: 55px !important;
+
+}
+
+/* active icon */
+
+.nav-item.active {
+
+  transform: scale(1.15);
+
+}
+
+/* indicator */
+
+.nav-indicator {
+
+  position: absolute !important;
+
+  width: 58px !important;
+
+  height: 52px !important;
+
+  border-radius: 16px !important;
+
+  background: rgba(0,180,255,0.35) !important;
+
+  backdrop-filter: blur(6px);
+
+  box-shadow: 0 0 12px #4f6bff !important;
+
+  transition: 0.35s cubic-bezier(.68,-0.55,.27,1.55);
+
+  z-index: -1;
+
+}
+
+/* space under content */
+
+.phone,
+
+.container {
+
+  padding-bottom: 120px !important;
+
+}
+/* FIX PAYMENT PAGE SPACING */
+.phone {
+  padding-bottom: 140px !important;
+}

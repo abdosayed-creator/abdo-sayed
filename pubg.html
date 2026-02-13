@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+
+<html lang="ar">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>PUBG UC</title>
+
+<!-- نفس ستايل المشروع -->
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="freefire-page">
+
+  <!-- HEADER -->
+
+  <div class="ff-header">
+
+    <div class="ff-icon" onclick="history.back()">←</div>
+
+    <span>اختر باقة PUBG المناسبة</span>
+
+    <div class="ff-icon">⟳</div>
+
+  </div>
+
+  <!-- BALANCE -->
+
+  <div class="ff-balance">
+
+    <span>رصيد النقاط :</span>
+
+    <strong id="userPoints">10000</strong>
+
+    <div class="ff-coin"></div>
+
+  </div>
+
+  <!-- LIST -->
+
+  <div class="ff-list">
+
+    <label class="ff-item">
+
+      <input type="radio" name="pack">
+
+      <span class="ff-radio"></span>
+
+      <div>
+
+        <h4>PUBG 60 UC</h4>
+
+        <p>يتطلب 6000 نقطة</p>
+
+      </div>
+
+      <div class="ff-diamond"></div>
+
+    </label>
+
+    <label class="ff-item">
+
+      <input type="radio" name="pack">
+
+      <span class="ff-radio"></span>
+
+      <div>
+
+        <h4>PUBG 325 UC</h4>
+
+        <p>يتطلب 32000 نقطة</p>
+
+      </div>
+
+      <div class="ff-diamond"></div>
+
+    </label>
+
+    <label class="ff-item">
+
+      <input type="radio" name="pack">
+
+      <span class="ff-radio"></span>
+
+      <div>
+
+        <h4>PUBG 660 UC</h4>
+
+        <p>يتطلب 65000 نقطة</p>
+
+      </div>
+
+      <div class="ff-diamond"></div>
+
+    </label>
+
+  </div>
+
+  <button class="ff-btn">تحويل الآن</button>
+</div>
+  
+<!-- Result Overlay -->
+<div class="result-overlay" id="resultBox">
+  <div class="result-content" id="resultContent">
+    <div class="result-icon" id="resultIcon">✔</div>
+    <p id="resultMessage">تم التحويل بنجاح</p>
+  </div>
+</div>
+  <!-- Loading Screen -->
+<div class="loading-screen" id="loading">
+  <div class="loader"></div>
+  <p>جاري تنفيذ التحويل...</p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

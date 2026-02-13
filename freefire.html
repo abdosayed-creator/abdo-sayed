@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+
+<html lang="ar">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>FreeFire</title>
+
+<!-- الستايل العام بتاع المشروع -->
+
+<link rel="stylesheet" href="style.css">
+
+<!-- الستايل الخاص بالصفحة -->
+
+<link rel="stylesheet" href="freefire.css">
+
+</head>
+
+<body>
+
+<div class="freefire-page">
+
+  <!-- HEADER -->
+
+  <div class="ff-header">
+
+    <div class="ff-icon" onclick="history.back()">←</div>
+
+    <span>اختر القطع المناسبة من الأسفل</span>
+
+    <div class="ff-icon">⟳</div>
+
+  </div>
+
+  <!-- BALANCE -->
+
+  <div class="ff-balance">
+
+    <span>عدد القطع :</span>
+
+    <strong id="userPoints">10000</strong>
+
+    <div class="ff-coin"></div>
+
+  </div>
+
+  <!-- PACKAGES -->
+
+  <div class="ff-list">
+
+      <label class="ff-item">
+      
+      <input type="radio" name="pack">
+
+      <span class="ff-radio"></span>
+
+      <div>
+
+        <h4>FreeFire Diamond 530 + 53</h4>
+
+        <p>يتطلب 4999 نقطة</p>
+
+      </div>
+
+      <div class="ff-diamond"></div>
+
+    </label>
+
+    <label class="ff-item">
+
+      <input type="radio" name="pack">
+
+      <span class="ff-radio"></span>
+
+      <div>
+
+        <h4>FreeFire Diamond 1080 + 108</h4>
+
+        <p>يتطلب 9999 نقطة</p>
+
+      </div>
+
+      <div class="ff-diamond"></div>
+
+    </label>
+    
+    <label class="ff-item">
+      
+  <input type="radio" name="pack">
+
+  <span class="ff-radio"></span>
+
+  <div>
+    
+    <h4>FreeFire Diamond 2200 + 220</h4>
+    <p>يتطلب 18999 نقطة</p>
+  </div>
+
+  <div class="ff-diamond"></div>
+      
+</label>
+    
+  </div>
+   
+  <button class="ff-btn">تحويل الآن</button>
+  
+  <!-- Result Overlay -->
+<div class="result-overlay" id="resultBox">
+  <div class="result-content" id="resultContent">
+    <div class="result-icon" id="resultIcon">✔</div>
+    <p id="resultMessage">تم التحويل بنجاح</p>
+  </div>
+</div>
+<!-- Loading Screen -->
+<div class="loading-screen" id="loading">
+  <div class="loader"></div>
+  <p>جاري تنفيذ التحويل...</p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
